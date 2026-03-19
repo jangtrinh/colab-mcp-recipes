@@ -1,19 +1,9 @@
 <p align="center">
-  <img src="https://colab.research.google.com/img/colab_favicon_256px.png" width="80" alt="Colab Logo" />
-  <br />
-  <strong>×</strong>
-  <br />
-  <img src="assets/mcp-logo.png" width="80" alt="MCP Logo" />
+  <img src="assets/cover.png" width="720" alt="Colab MCP Recipes — 106 Ready-to-Use AI Agent Workflows" />
 </p>
 
-<h1 align="center">Colab MCP Recipes</h1>
-
 <p align="center">
-  <strong>One prompt → complete notebook on Google's free GPUs.</strong>
-  <br />
-  Give your AI agent superpowers: free GPU compute, Google ecosystem integration, and zero-setup Python — all through MCP.
-  <br /><br />
-  <em>106 ready-to-use recipes · Curated by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a></em>
+  <em>Curated by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a></em>
 </p>
 
 <p align="center">
