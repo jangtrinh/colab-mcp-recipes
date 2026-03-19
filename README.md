@@ -9,123 +9,34 @@
 <h1 align="center">Colab MCP Recipes</h1>
 
 <p align="center">
-  <strong>The definitive collection of AI agent workflows for Google Colab MCP.</strong>
+  <strong>One prompt → complete notebook on Google's free GPUs.</strong>
   <br />
-  Turn your AI agent into a cloud-powered data scientist, ML engineer, and researcher.
-  <br />
-  <em>Curated by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a></em>
+  Give your AI agent superpowers: free GPU compute, Google ecosystem integration, and zero-setup Python — all through MCP.
+  <br /><br />
+  <em>106 ready-to-use recipes · Curated by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a></em>
 </p>
 
 <p align="center">
-  <a href="#-recipe-catalog--106-recipes"><img src="https://img.shields.io/badge/📚_Recipes-106-FF6F00?style=for-the-badge" alt="106 Recipes" /></a>
   <a href="#-quick-start"><img src="https://img.shields.io/badge/🚀_Quick_Start-3_Steps-2196F3?style=for-the-badge" alt="Quick Start" /></a>
-  <a href="https://github.com/googlecolab/colab-mcp"><img src="https://img.shields.io/badge/Colab_MCP-Official-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Colab MCP" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50?style=for-the-badge" alt="License" /></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-00C853?style=for-the-badge" alt="PRs Welcome" /></a>
+  <a href="#-start-here--top-5-picks"><img src="https://img.shields.io/badge/⭐_Start_Here-Top_5-FF6F00?style=for-the-badge" alt="Start Here" /></a>
+  <a href="#-full-recipe-catalog-106"><img src="https://img.shields.io/badge/📚_All_Recipes-106-4CAF50?style=for-the-badge" alt="106 Recipes" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GPU-35_recipes-E91E63?style=flat-square" alt="GPU" />
-  <img src="https://img.shields.io/badge/Data_Science-21_recipes-9C27B0?style=flat-square" alt="Data Science" />
-  <img src="https://img.shields.io/badge/Google-17_recipes-4285F4?style=flat-square" alt="Google" />
-  <img src="https://img.shields.io/badge/Education-16_recipes-FF9800?style=flat-square" alt="Education" />
-  <img src="https://img.shields.io/badge/Utility-7_recipes-00BCD4?style=flat-square" alt="Utility" />
-  <img src="https://img.shields.io/badge/Security-6_recipes-F44336?style=flat-square" alt="Security" />
-  <img src="https://img.shields.io/badge/Multi--MCP-5_recipes-607D8B?style=flat-square" alt="Multi-MCP" />
+  <a href="https://github.com/jangtrinh/colab-mcp-recipes/stargazers"><img src="https://img.shields.io/github/stars/jangtrinh/colab-mcp-recipes?style=social" alt="Stars" /></a>
+  <a href="https://github.com/jangtrinh/colab-mcp-recipes/network/members"><img src="https://img.shields.io/github/forks/jangtrinh/colab-mcp-recipes?style=social" alt="Forks" /></a>
+  <a href="https://github.com/googlecolab/colab-mcp"><img src="https://img.shields.io/badge/Colab_MCP-Official-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab MCP" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50?style=flat-square" alt="License" /></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-00C853?style=flat-square" alt="PRs Welcome" /></a>
 </p>
-
----
-
-## 💡 What is this?
-
-**Google released [Colab MCP](https://github.com/googlecolab/colab-mcp) on March 17, 2026** — an open-source MCP server that lets any AI agent programmatically control Google Colab notebooks.
-
-This repository is a **curated collection of ready-to-use workflow recipes** that unlock the full potential of Colab MCP. Each recipe gives you:
-
-- 🎯 **Copy-paste prompt templates** that actually work
-- 📋 **Step-by-step breakdowns** of what the agent does
-- 💻 **Example outputs** showing real notebook results
-- 💡 **Pro tips** to customize and extend
-
-> **Think of it as a cookbook** — pick a recipe, paste the prompt, and watch your AI agent build a complete notebook on Google's cloud GPUs.
-
----
-
-## 🔥 Why MCP + Colab? (For Techies)
-
-You already have Colab. You already have an AI agent. **Why connect them via MCP?**
-
-### The Problem
-
-| Without MCP | With MCP |
-|---|---|
-| Copy-paste code between AI chat and Colab | Agent writes AND runs code directly in Colab |
-| Manually switch between windows | One conversation, zero context-switching |
-| "Run this locally" = no GPU, OOM errors | Free T4/L4 GPU, 12+ GB RAM, sandboxed |
-| Results stuck in chat = lost | Results persist in a shareable notebook |
-
-### The Real Power: Composability
-
-MCP isn't just a Colab remote control. It's a **protocol** — meaning you can chain multiple MCP servers together:
-
-```
-Your Agent
-  ├── Colab MCP    → Run experiments on free GPUs
-  ├── GitHub MCP   → Commit results to a repo
-  ├── Notion MCP   → Update project docs automatically
-  └── Slack MCP    → Notify your team when done
-```
-
-**One prompt. Four tools. Zero manual work.**
-
-### Why Hackers Should Care
-
-| Reason | Details |
-|--------|---------|
-| 🆓 **Free GPU sandbox** | T4 (15GB VRAM), L4, even A100 on Colab Pro — your agent gets GPU without touching your machine |
-| 🔒 **Isolated execution** | Code runs in Google's sandbox, not your local env — safe for untrusted experiments |
-| 🤖 **Headless automation** | No browser needed. Your agent controls Colab programmatically via JSON-RPC |
-| 🔗 **Multi-MCP pipelines** | Chain Colab + GitHub + filesystem + database MCP servers for end-to-end workflows |
-| 📦 **Reproducible artifacts** | Every run produces a `.ipynb` notebook — sharable, version-controllable, re-runnable |
-| ⚡ **Agent-native compute** | Your AI agent thinks in code. Now it can also *execute* that code on cloud infra, in the same conversation |
-
-### The Mental Model
-
-```
-Before MCP:   Human → Colab (manual)
-After MCP:    Human → Agent → Colab (automated)
-
-Before MCP:   "Hey AI, write me a training script" → copy → paste → run → check → repeat
-After MCP:    "Train a model on this data" → done. Notebook ready. Results logged.
-```
-
-> 💡 **TL;DR for hackers:** Colab MCP turns your AI agent into a cloud compute orchestrator with free GPUs. It's `ssh` for the AI age — except your agent writes the code, runs it, debugs it, and reports back.
-
----
-
-## 🏗️ How It Works
-
-```mermaid
-graph LR
-    A[You] -->|Prompt| B[AI Agent]
-    B -->|MCP Protocol| C[Colab MCP Server]
-    C -->|Creates & Runs| D[Google Colab Notebook]
-    D -->|Free GPU/TPU| E[Results & Visualizations]
-    
-    style A fill:#4285F4,stroke:#333,color:#fff
-    style B fill:#EA4335,stroke:#333,color:#fff
-    style C fill:#FBBC04,stroke:#333,color:#000
-    style D fill:#34A853,stroke:#333,color:#fff
-    style E fill:#4285F4,stroke:#333,color:#fff
-```
-
-**Compatible AI Agents:** Gemini CLI · Claude Code · Cursor · VS Code Copilot · Any MCP-compatible client
 
 ---
 
 ## ⚡ Quick Start
 
-### 1. Install the MCP Server
+**3 steps. Under 2 minutes.**
+
+### 1. Install the MCP server
 
 ```bash
 pip install uv
@@ -145,19 +56,67 @@ pip install uv
 }
 ```
 
-### 3. Pick a recipe and go!
+> 📖 **Setup guides:** [Gemini CLI](setup/gemini-cli.md) · [Claude Code](setup/claude-code.md) · [Cursor / VS Code](setup/cursor.md)
 
-Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste it into your AI agent.
+### 3. Copy a recipe prompt and go!
 
-> 📖 **Detailed setup guides:** [Gemini CLI](setup/gemini-cli.md) · [Claude Code](setup/claude-code.md) · [Cursor / VS Code](setup/cursor.md)
+Pick any recipe below, paste the prompt into your AI agent, and watch it build a full notebook on Google's cloud.
 
 ---
 
-## 📚 Recipe Catalog — 106 Recipes
+## ⭐ Start Here — Top 5 Picks
 
-> Organized by **Colab's 6 Biggest Advantages**. Click any recipe to get the prompt template.
+**Not sure where to begin?** These 5 recipes showcase the best of Colab MCP:
 
-### 🆓 Free GPU/TPU — Deep Learning & Training (10)
+| | Recipe | Why this one |
+|---|--------|-------------|
+| 🔥 | **[CSV → Insights](recipes/data-analysis/csv-to-insights.md)** | Works instantly — upload any CSV, get a full analysis notebook |
+| 🧠 | **[Run Llama 3](recipes/generative-ai/run-llama.md)** | Experience free GPU power: run a real LLM with one prompt |
+| 🎨 | **[Stable Diffusion](recipes/generative-ai/stable-diffusion.md)** | Visual wow: generate images from text on Colab's GPU |
+| 📊 | **[A/B Test Analysis](recipes/data-science/ab-test-analysis.md)** | Business-ready: statistical significance, power analysis, Bayesian |
+| 🔗 | **[Colab → GitHub](recipes/multi-mcp/colab-to-github.md)** | Multi-MCP magic: train model → auto-commit results to repo |
+
+---
+
+## 🏗️ How It Works
+
+```mermaid
+graph LR
+    A[You] -->|Prompt| B[AI Agent]
+    B -->|MCP Protocol| C[Colab MCP Server]
+    C -->|Creates & Runs| D[Google Colab Notebook]
+    D -->|Free GPU/TPU| E[Results & Visualizations]
+    
+    style A fill:#4285F4,stroke:#333,color:#fff
+    style B fill:#EA4335,stroke:#333,color:#fff
+    style C fill:#FBBC04,stroke:#333,color:#000
+    style D fill:#34A853,stroke:#333,color:#fff
+    style E fill:#4285F4,stroke:#333,color:#fff
+```
+
+**Works with:** Gemini CLI · Claude Code · Cursor · VS Code Copilot · Any MCP-compatible client
+
+---
+
+## 🔥 Why Colab MCP?
+
+| Without MCP | With Colab MCP |
+|---|---|
+| Copy-paste code between AI chat and Colab | Agent writes AND runs code directly |
+| "Run this locally" = no GPU, OOM errors | **Free T4 GPU**, 12+ GB RAM, sandboxed |
+| Results stuck in chat = lost | Persists in a shareable `.ipynb` notebook |
+| One tool at a time | **Chain** Colab + GitHub + Sheets + Slack |
+
+> 💡 **For hackers:** Colab MCP = `ssh` for the AI age. Your agent writes code, runs it on cloud GPUs, debugs it, and reports back — in one conversation. [Read the full deep-dive →](docs/why-colab-mcp.md)
+
+---
+
+## 📚 Full Recipe Catalog (106)
+
+> Click a category to expand. Each recipe includes a copy-paste prompt template.
+
+<details>
+<summary><strong>🆓 Free GPU/TPU — Deep Learning & Training (13)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -175,7 +134,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Video Classification](recipes/gpu-computing/video-classification.md) | 🔴 | Classify video content with VideoMAE transformers |
 | [Pose Estimation](recipes/gpu-computing/pose-estimation.md) | 🟡 | Human body pose detection with MediaPipe |
 
-### 🆓 Free GPU/TPU — Generative AI & LLMs (14)
+</details>
+
+<details>
+<summary><strong>🆓 Free GPU/TPU — Generative AI & LLMs (14)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -194,7 +156,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Quantize LLM (4-bit)](recipes/generative-ai/quantize-llm.md) | 🔴 | GPTQ/AWQ quantization — 75% size reduction |
 | [Embedding Generator](recipes/generative-ai/embedding-generator.md) | 🟡 | Batch embeddings at 3000+ texts/sec on GPU |
 
-### 🆓 Free GPU/TPU — Computer Vision (8)
+</details>
+
+<details>
+<summary><strong>🆓 Free GPU/TPU — Computer Vision (8)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -207,7 +172,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Medical Image Analysis](recipes/cv/medical-image-analysis.md) | 🔴 | X-ray classification with Grad-CAM explainability |
 | [Satellite Classification](recipes/cv/satellite-classification.md) | 🔴 | Land-use classification from satellite imagery |
 
-### 📦 Pre-installed ML Ecosystem — Data Science (16)
+</details>
+
+<details>
+<summary><strong>📦 Pre-installed ML Ecosystem — Data Science (16)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -228,7 +196,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Interactive Dashboard](recipes/data-science/interactive-dashboard.md) | 🟡 | Plotly Dash served via ngrok |
 | [Animated Chart](recipes/data-science/animated-chart.md) | 🟡 | Bar chart race, animated scatter plots |
 
-### 📦 Pre-installed Ecosystem — Visualization & Reporting (5)
+</details>
+
+<details>
+<summary><strong>📦 Pre-installed Ecosystem — Visualization & Reporting (5)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -238,7 +209,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Presentation Slides](recipes/data-science/presentation-slides.md) | 🟡 | Auto-generate reveal.js HTML presentations |
 | [Data Quality Check](recipes/automation/data-quality-check.md) | 🟡 | Validate completeness, consistency, anomalies |
 
-### 🔗 Google Ecosystem Integration (17)
+</details>
+
+<details>
+<summary><strong>🔗 Google Ecosystem Integration (17)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -259,7 +233,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Vertex AI Deployment](recipes/google-integration/vertex-ai-deployment.md) | 🔴 | Deploy trained models to production endpoints |
 | [Cloud Storage Data Lake](recipes/google-integration/cloud-storage-data-lake.md) | 🟡 | Query Parquet on GCS with DuckDB (no BQ cost!) |
 
-### ⚡ Zero-Setup Cloud Python (6)
+</details>
+
+<details>
+<summary><strong>⚡ Zero-Setup Cloud Python (7)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -271,7 +248,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [QR Code Generator](recipes/utility/qr-code-generator.md) | 🟢 | Batch QR codes with custom colors and logos |
 | [URL Health Checker](recipes/utility/url-health-checker.md) | 🟢 | Monitor uptime, response times, broken links |
 
-### 👥 Collaboration — Education (11)
+</details>
+
+<details>
+<summary><strong>👥 Collaboration — Education (11)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -287,7 +267,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Regex Tester](recipes/education/regex-tester.md) | 🟢 | Test, explain, and learn regex patterns |
 | [Git Simulator](recipes/education/git-simulator.md) | 🟡 | Safe sandbox for learning Git workflows |
 
-### 👥 Collaboration — Research (5)
+</details>
+
+<details>
+<summary><strong>👥 Collaboration — Research (5)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -297,7 +280,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Dataset Card Generator](recipes/research/dataset-card-generator.md) | 🟢 | Auto-generate HuggingFace-style dataset docs |
 | [ArXiv Summarizer](recipes/research/arxiv-summarizer.md) | 🟡 | Fetch and summarize papers by topic |
 
-### 🔒 Sandboxed Execution — Security & Data (6)
+</details>
+
+<details>
+<summary><strong>🔒 Sandboxed Execution — Security & Data (6)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -308,7 +294,10 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [Dataset Deduplication](recipes/security/dataset-deduplication.md) | 🟡 | Fuzzy matching to find near-duplicate records |
 | [Encryption Lab](recipes/security/data-encryption-lab.md) | 🟡 | AES, RSA, hashing — learn crypto hands-on |
 
-### 🔗 Multi-MCP Chains (5)
+</details>
+
+<details>
+<summary><strong>🔗 Multi-MCP Chains (5)</strong></summary>
 
 | Recipe | Difficulty | Description |
 |--------|-----------|-------------|
@@ -318,18 +307,22 @@ Browse the [Recipe Catalog](#-recipe-catalog) below, copy the prompt, and paste 
 | [GitHub Issues → Analysis](recipes/multi-mcp/github-issues-analysis.md) | 🟡 | Auto-analyze repo health from issue/PR data |
 | [Slack Alert → Investigation](recipes/multi-mcp/slack-alert-investigation.md) | 🔴 | Alert-triggered automated incident investigation |
 
+</details>
+
 ---
 
 ## 🧠 System Prompts
 
-Pre-built personas that make your AI agent excel at specific domains:
+Supercharge your recipes with pre-built agent personas:
 
-| Prompt | Use With |
-|--------|----------|
-| [Data Analyst](prompts/system-prompts/data-analyst.md) | Data Analysis recipes |
-| [ML Engineer](prompts/system-prompts/ml-engineer.md) | ML Training recipes |
-| [Researcher](prompts/system-prompts/researcher.md) | Research recipes |
-| [Educator](prompts/system-prompts/educator.md) | Education recipes |
+| Prompt | Best For | What It Does |
+|--------|----------|-------------|
+| [Data Analyst](prompts/system-prompts/data-analyst.md) | Data Science recipes | Thinks in pandas, asks clarifying questions about data |
+| [ML Engineer](prompts/system-prompts/ml-engineer.md) | GPU/Training recipes | Optimizes for GPU memory, picks best architectures |
+| [Researcher](prompts/system-prompts/researcher.md) | Research recipes | Structures experiments, cites papers, tracks results |
+| [Educator](prompts/system-prompts/educator.md) | Education recipes | Explains concepts, adds interactive widgets, progressive difficulty |
+
+> 💡 **Pro tip:** Combine a system prompt + a recipe for best results. Example: Use the ML Engineer prompt with the Quick Fine-tune recipe.
 
 ---
 
