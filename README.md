@@ -353,5 +353,5 @@ MIT © [Jang Trịnh](https://linkedin.com/in/jangtrinh)
   <a href="https://github.com/googlecolab/colab-mcp">Official Colab MCP</a> · 
   <a href="https://modelcontextprotocol.io">MCP Protocol</a>
   <br /><br />
-  <sub>Made with 🧡 by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a> — Head of Design @ Elfie · Founder @ EaseUI</sub>
+  <sub>Made with 🧡 by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a> — Founder @ EaseUI · Ex-Head of Design @ Elfie</sub>
 </p>
