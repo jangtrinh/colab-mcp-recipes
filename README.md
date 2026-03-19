@@ -3,7 +3,7 @@
   <br />
   <strong>×</strong>
   <br />
-  <img src="https://modelcontextprotocol.io/favicon.svg" width="60" alt="MCP Logo" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Model_Context_Protocol_logo.png" width="80" alt="MCP Logo" />
 </p>
 
 <h1 align="center">Colab MCP Recipes</h1>
@@ -17,10 +17,21 @@
 </p>
 
 <p align="center">
-  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_Start-3_Steps-blue?style=for-the-badge" alt="Quick Start" /></a>
+  <a href="#-recipe-catalog--106-recipes"><img src="https://img.shields.io/badge/📚_Recipes-106-FF6F00?style=for-the-badge" alt="106 Recipes" /></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/🚀_Quick_Start-3_Steps-2196F3?style=for-the-badge" alt="Quick Start" /></a>
   <a href="https://github.com/googlecolab/colab-mcp"><img src="https://img.shields.io/badge/Colab_MCP-Official-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Colab MCP" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" /></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge" alt="PRs Welcome" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50?style=for-the-badge" alt="License" /></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-00C853?style=for-the-badge" alt="PRs Welcome" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GPU-35_recipes-E91E63?style=flat-square" alt="GPU" />
+  <img src="https://img.shields.io/badge/Data_Science-21_recipes-9C27B0?style=flat-square" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Google-17_recipes-4285F4?style=flat-square" alt="Google" />
+  <img src="https://img.shields.io/badge/Education-16_recipes-FF9800?style=flat-square" alt="Education" />
+  <img src="https://img.shields.io/badge/Utility-7_recipes-00BCD4?style=flat-square" alt="Utility" />
+  <img src="https://img.shields.io/badge/Security-6_recipes-F44336?style=flat-square" alt="Security" />
+  <img src="https://img.shields.io/badge/Multi--MCP-5_recipes-607D8B?style=flat-square" alt="Multi-MCP" />
 </p>
 
 ---
@@ -341,9 +352,13 @@ MIT © [Jang Trịnh](https://linkedin.com/in/jangtrinh)
 ---
 
 <p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Model_Context_Protocol_logo.png" width="40" alt="MCP" />
+  <br /><br />
   <strong>If this helped you, give it a ⭐ — it helps others discover these recipes!</strong>
   <br /><br />
   <a href="https://linkedin.com/in/jangtrinh">LinkedIn</a> · 
   <a href="https://github.com/googlecolab/colab-mcp">Official Colab MCP</a> · 
   <a href="https://modelcontextprotocol.io">MCP Protocol</a>
+  <br /><br />
+  <sub>Made with 🧡 by <a href="https://linkedin.com/in/jangtrinh">Jang Trịnh</a> — Head of Design @ Elfie · Founder @ EaseUI</sub>
 </p>
