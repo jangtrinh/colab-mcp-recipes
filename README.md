@@ -3,7 +3,7 @@
   <br />
   <strong>×</strong>
   <br />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Model_Context_Protocol_logo.png" width="80" alt="MCP Logo" />
+  <img src="assets/mcp-logo.png" width="80" alt="MCP Logo" />
 </p>
 
 <h1 align="center">Colab MCP Recipes</h1>
@@ -352,7 +352,7 @@ MIT © [Jang Trịnh](https://linkedin.com/in/jangtrinh)
 ---
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Model_Context_Protocol_logo.png" width="40" alt="MCP" />
+  <img src="assets/mcp-logo.png" width="40" alt="MCP" />
   <br /><br />
   <strong>If this helped you, give it a ⭐ — it helps others discover these recipes!</strong>
   <br /><br />
