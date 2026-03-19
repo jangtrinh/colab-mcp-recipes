@@ -9,10 +9,18 @@ Thank you for your interest in contributing! This project thrives on community r
 | Category | Path | Focus |
 |----------|------|-------|
 | Data Analysis | `recipes/data-analysis/` | EDA, visualization, pipelines |
+| Data Science | `recipes/data-science/` | Forecasting, clustering, statistics |
 | ML Training | `recipes/ml-training/` | Models, tuning, evaluation |
+| GPU Computing | `recipes/gpu-computing/` | NLP, speech, video, pose estimation |
+| Generative AI | `recipes/generative-ai/` | LLMs, diffusion, RAG, embeddings |
+| Computer Vision | `recipes/cv/` | Segmentation, OCR, super-resolution |
+| Google Integration | `recipes/google-integration/` | Drive, Sheets, BigQuery, Vertex AI |
 | Research | `recipes/research/` | Papers, experiments, surveys |
 | Automation | `recipes/automation/` | Scrapers, reports, monitoring |
 | Education | `recipes/education/` | Tutorials, explainers, quizzes |
+| Utility | `recipes/utility/` | Email, QR codes, price tracking |
+| Security | `recipes/security/` | PII detection, encryption, JWT |
+| Multi-MCP | `recipes/multi-mcp/` | Multi-server chain workflows |
 
 > **New category?** Open a discussion first so we can align on scope.
 
