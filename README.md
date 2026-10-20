@@ -16,7 +16,7 @@
   <a href="https://github.com/jangtrinh/colab-mcp-recipes/stargazers"><img src="https://img.shields.io/github/stars/jangtrinh/colab-mcp-recipes?style=social" alt="Stars" /></a>
   <a href="https://github.com/jangtrinh/colab-mcp-recipes/network/members"><img src="https://img.shields.io/github/forks/jangtrinh/colab-mcp-recipes?style=social" alt="Forks" /></a>
   <a href="https://github.com/googlecolab/colab-mcp"><img src="https://img.shields.io/badge/Colab_MCP-Official-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab MCP" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50?style=flat-square" alt="License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm_Shield_1.0.0-4CAF50?style=flat-square" alt="License" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-00C853?style=flat-square" alt="PRs Welcome" /></a>
 </p>
 
