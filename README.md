@@ -330,7 +330,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 
 ## 📜 License
 
-MIT © [Jang Trịnh](https://linkedin.com/in/jangtrinh)
+[PolyForm Shield 1.0.0](LICENSE) © [Jang Trịnh](https://linkedin.com/in/jangtrinh) — free to use and modify; no resale or competing products.
 
 ---
 
